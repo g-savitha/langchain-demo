@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Config and secret files
+config.py
+config.json
+config.yaml
+config.yml
+.env.local
+.env.*.local
+secrets.json
+.secrets
+*.pem
+*.key
+*.cert
+credentials.json
+.aws/
+.gcp/
+.azure/
